@@ -1,21 +1,19 @@
 #include <stdio.h>
 int main()
 {
-    int num, num1,num2,num3, num4, num5,num6, rev, rev2, rev3, reverse;
-    printf("Enter any three digit number: ");
-    scanf("%d", &num);
- 
-    
-    num1 = num%10;
-    num2 = num/10;
-    num3 = num2%10;
-    num4 = num3/10;
-    num5 = num4%10;
-    rev = num5;
-    // num6 = num/1000;
+    int n;
+    printf("Enter the no. of the rows: ");
+    scanf("%d", &n);
 
-    // reverse = (num1*1000)+(num3*100)+(num5*10)+(num6);
-    printf("the reverse num is: %d\n", num5);
+    for(int i = 1; i<=n; i++){
+        for(int j = 1; j<=n-i; j++){
+            printf(" ");
+        }
+        for(int k = 1; k<= (2*i-1); k++){
+            printf("* ");
+
+        }
+        printf("\n");
+    }
     return 0;
-
-}
+}   
