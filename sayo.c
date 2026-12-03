@@ -1,38 +1,15 @@
-#include <stdio.h>
-int nfact(int n){
-    int nfact = 1;
-    for(int i = 1; i<= n; i++){
-        nfact = nfact*i;
-    }
-    return nfact;
-}
-int rfact(int r){
-    int rfact = 1;
-    for(int i = 1; i<=r; i++){
-        rfact = rfact*i;
-    }
-    return rfact;
-}
-int nrfact(int n, int r){
-    int nrfact = 1;
-    for(int i = 1; i<=n-r; i++){
-        nrfact = nrfact*i;
-    }
-    return nrfact;
-}
+#include<stdio.h>
 int main(){
-    int n, r;
-    printf("Enter the valur of n: ");
+    int n;
+    printf("Enter the no of rows: ");
     scanf("%d", &n);
-    printf("Enter the value of r: ");
-    scanf("%d", &r);
 
-    int nf = nfact(n);
-    int rf = rfact(r);
-    int nrf = nrfact(n, r);
+    for(int i = 1; i<=n; i++){
+        for(int j = 1; j<=n-i+1; j++){
+            printf("*", j);
 
-    int ncr = (nf/(rf*nrf));
-    printf("The factorial is: %d\n", ncr);
-
+        }
+        printf("\n");
+    }
     return 0;
 }
